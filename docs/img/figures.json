@@ -1,0 +1,87 @@
+{
+ "shader_cost": {
+  "source": "comment block 'Chains, chosen 2026-10-06' in scripts/adaptive-enhance.lua: libplacebo fresh passes per frame, 1080p source on 2560x1440, RX 9070 XT",
+  "chains": [
+   "no shader",
+   "KrigBilateral + CAS-scaled",
+   "CfL + ravu-zoom-ar-r3",
+   "CfL + ArtCNN C4F16",
+   "Krig + ArtCNN C4F32 (old default)"
+  ],
+  "ms": [
+   0.84,
+   1.3,
+   1.8,
+   4.5,
+   10.9
+  ],
+  "refresh_hz": 180
+ },
+ "interpolation": {
+  "source": "interpolation table in README.md, measured 2026-10-07: Ryzen 7 7700, 180 Hz, shaders on; percent of realtime, 100 = full speed, low end of a measured range",
+  "columns": [
+   "flow to 90",
+   "flow to 180",
+   "block to 90",
+   "block to 180"
+  ],
+  "rows": [
+   "1080p30",
+   "1080p60",
+   "4K30 (at 1440p)",
+   "4K60 (at 1440p)"
+  ],
+  "percent": [
+   [
+    100,
+    85,
+    100,
+    100
+   ],
+   [
+    100,
+    65,
+    100,
+    100
+   ],
+   [
+    80,
+    52,
+    100,
+    73
+   ],
+   [
+    34,
+    35,
+    100,
+    32
+   ]
+  ],
+  "label": [
+   [
+    "ok",
+    "85%",
+    "ok",
+    "ok"
+   ],
+   [
+    "ok",
+    "65-78%",
+    "ok",
+    "ok"
+   ],
+   [
+    "80%",
+    "52%",
+    "ok",
+    "73%"
+   ],
+   [
+    "34%",
+    "35%",
+    "ok",
+    "32%"
+   ]
+  ]
+ }
+}
