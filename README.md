@@ -153,14 +153,14 @@ Programs: `winget uninstall shinchiro.mpv` (likewise `yt-dlp.yt-dlp`, `DenoLand.
 
 ## Licences
 
-This repository's own files are [MIT](LICENSE). The components below are not part of the source tree; the installer downloads them.
+This repository's own files are [MIT](LICENSE), except the two MVTools patches in [`third_party/mvtools`](third_party/mvtools), which are under GPL-2.0 like MVTools. The components below are not part of the source tree; the installer downloads them.
 
 | Component | Author | Licence |
 |---|---|---|
 | [mpv](https://mpv.io) (shinchiro build) | mpv developers | GPL-2.0+ / LGPL-2.1+ |
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | yt-dlp contributors | Unlicense |
 | [VapourSynth](https://github.com/vapoursynth/vapoursynth) | Fredrik Mellbin | LGPL-2.1 |
-| [vapoursynth-mvtools](https://github.com/dubhater/vapoursynth-mvtools) v29_2 | dubhater et al. | GPL-2.0 |
+| [vapoursynth-mvtools](https://github.com/dubhater/vapoursynth-mvtools) v29_2 (and the two patches to it in [`third_party/mvtools`](third_party/mvtools)) | dubhater et al. | GPL-2.0 |
 | [VapourSynth-RIFE-ncnn-Vulkan](https://github.com/styler00dollar/VapourSynth-RIFE-ncnn-Vulkan) r9_mod_v33 + rife-v4.6 model | HolyWu, styler00dollar; RIFE by hzwer | MIT |
 | [KrigBilateral](https://gist.github.com/igv/a015fc885d5c22e6891820ad89555637) | igv | LGPL-3.0 |
 | [adaptive-sharpen](https://gist.github.com/igv/8a77e4eb8276753b54bb94c1c50c317e) | bacondither (port: igv) | BSD-2-Clause |

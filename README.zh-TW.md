@@ -153,14 +153,14 @@ CfL 是「由亮度預測色度」。這張表是自動模式；`Alt+a`（動畫
 
 ## 授權
 
-本 repo 自己的檔案採 [MIT](LICENSE)。下列元件不在原始碼裡，由安裝程式下載。
+本 repo 自己的檔案採 [MIT](LICENSE)；[`third_party/mvtools`](third_party/mvtools) 裡兩個 MVTools 修補例外，和 MVTools 一樣採 GPL-2.0。下列元件不在原始碼裡，由安裝程式下載。
 
 | 元件 | 作者 | 授權 |
 |---|---|---|
 | [mpv](https://mpv.io)（shinchiro 版本） | mpv developers | GPL-2.0+ / LGPL-2.1+ |
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | yt-dlp contributors | Unlicense |
 | [VapourSynth](https://github.com/vapoursynth/vapoursynth) | Fredrik Mellbin | LGPL-2.1 |
-| [vapoursynth-mvtools](https://github.com/dubhater/vapoursynth-mvtools) v29_2 | dubhater et al. | GPL-2.0 |
+| [vapoursynth-mvtools](https://github.com/dubhater/vapoursynth-mvtools) v29_2（含 [`third_party/mvtools`](third_party/mvtools) 裡對它的兩個修補） | dubhater et al. | GPL-2.0 |
 | [VapourSynth-RIFE-ncnn-Vulkan](https://github.com/styler00dollar/VapourSynth-RIFE-ncnn-Vulkan) r9_mod_v33 + rife-v4.6 模型 | HolyWu, styler00dollar；RIFE 為 hzwer | MIT |
 | [KrigBilateral](https://gist.github.com/igv/a015fc885d5c22e6891820ad89555637) | igv | LGPL-3.0 |
 | [adaptive-sharpen](https://gist.github.com/igv/8a77e4eb8276753b54bb94c1c50c317e) | bacondither（移植：igv） | BSD-2-Clause |
