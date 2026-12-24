@@ -123,7 +123,7 @@ PSNR in dB of one paused frame against a 1440p reference downscaled from a 4K ma
 | CfL + ravu-zoom-ar-r3 | 32.71 / 46.86 / 46.64 | 32.06 / 42.07 / 44.13 |
 | KrigBilateral + CAS-scaled | 32.69 / 45.21 / 46.10 | 31.79 / 39.13 / 43.59 |
 
-Read with care: one frame per content type, a Lanczos-downscaled reference (which favours soft scalers and punishes sharpening), and 0.1–0.3 dB is noise. Only the large gaps are solid: FSR and NIS scored 3–8 dB lower and were dropped, and ArtCNN C4F32 cost more than twice C4F16 for the same quality. A proper comparison would use many frames, a lossless source and SSIMULACRA2 or VMAF.
+Read with care: one frame per content type, a Lanczos-downscaled reference (which favours soft scalers and punishes sharpening), and 0.1–0.3 dB is noise. Only the large gaps are solid: FSR and NIS scored 3–8 dB lower on the 2D anime frame (0.1–2.5 dB on the other two) and were dropped, and ArtCNN C4F32 cost more than twice C4F16 for the same quality. A proper comparison would use many frames, a lossless source and SSIMULACRA2 or VMAF.
 
 ## Troubleshooting
 
